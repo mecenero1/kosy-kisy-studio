@@ -83,3 +83,30 @@ footer { padding:28px 0; flex-wrap:wrap; font-size:14px }
   footer { align-items:flex-start; flex-direction:column; gap:12px }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } * { transition:none!important } }
+/* Client neon artwork and visit questions */
+.hero h1 { color:#461552; text-shadow:0 0 1px #ff8cde,0 0 16px #fc64ce40 }
+.hero em { color:#d60066; text-shadow:1px 1px 0 #fff,2px 2px 0 #910c70,0 0 16px #ff00854a }
+h2 { color:#49144d; text-shadow:0 0 16px #ff52d22b }
+.motion-panel { background:#030905; aspect-ratio:1.12; overflow:hidden; border-radius:14px; box-shadow:0 0 0 1px #a5e8dc,0 0 30px #fc4bba1a }
+.motion-panel::before { display:none }
+.cat-video { display:block; width:100%; height:100%; object-fit:cover; background:#030905 }
+.motion-control { position:absolute; bottom:16px; right:16px; border:1px solid #78fff7; border-radius:99px; min-height:44px; padding:9px 18px; color:#d5fffc; background:#061f21e8; font:600 14px/1.2 "Segoe UI",sans-serif; cursor:pointer }
+.motion-control:hover { background:#114b47 }
+.motion-control[hidden] { display:none }
+.faq { display:grid; grid-template-columns:.7fr 1.3fr; align-items:start; gap:7%; border-top:1px solid var(--rule) }
+.faq-picture { overflow:hidden; background:#020704; border-radius:14px }
+.faq-picture img { width:100%; display:block; height:auto }
+.faq h2 { margin:12px 0 30px; color:#b90058; text-shadow:0 0 16px #ff00852b }
+.faq details { border-top:1px solid var(--rule) }
+.faq summary { font-size:clamp(20px,1.8vw,28px); letter-spacing:-.025em }
+.faq summary::before { display:none }
+.faq summary::after { display:grid; place-items:center; flex:0 0 32px; width:32px; height:32px; border-radius:50%; color:#841649; background:#ffe0ef; font-weight:400 }
+.faq details[open] summary::after { background:#bffff4; color:#08564c }
+.faq details p { margin:14px 40px 8px 0; line-height:1.65 }
+@media(max-width:720px) {
+  .motion-panel { height:clamp(260px,80vw,400px) }
+  .faq { grid-template-columns:1fr; gap:30px }
+  .faq-content { grid-row:1 }
+  .faq-picture { max-width:360px; width:100%; margin-inline:auto }
+  .faq-picture img { height:340px; object-fit:contain }
+}

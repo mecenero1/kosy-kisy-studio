@@ -6,14 +6,14 @@
 <meta name="description" content="Наращивание волос и перманентный макияж на Ворошиловском проспекте, 34. Услуги студии, запись к мастеру и маршрут.">
 <title>Косы Кисы — салон красоты в Ростове-на-Дону</title>
 <link rel="stylesheet" href="site.css">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'none'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'none'; media-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <body>
 <a class="skip" href="#main">К содержанию</a>
 <header class="wrap">
 <a class="logo" href="./index.html">Косы Кисы</a>
 <nav aria-label="Основное меню">
 <a href="#services">Услуги</a>
-<a href="#visit">О студии</a>
+<a href="#faq">Вопросы</a>
 <a href="#contact">Контакты</a>
 </nav>
 <a class="btn" href="#contact">Записаться</a>
@@ -30,8 +30,9 @@
 <a href="#services">Услуги студии</a>
 </div>
 </div>
-<div class="poster">
-<img class="art" src="neon-cat.svg" width="640" height="500" alt="Неоновая вывеска студии в форме котика с розовыми усами и бирюзовой улыбкой">
+<div class="poster motion-panel">
+<video id="neon-video" class="cat-video" src="neon-motion.mp4" poster="neon-photo.jpg" muted loop playsinline preload="metadata" aria-label="Анимация радужного кота" controls></video>
+<button class="motion-control" type="button" aria-controls="neon-video" hidden>Включить анимацию</button>
 </div>
 </section>
 <div class="strip">
@@ -61,6 +62,14 @@
 <!-- Добавьте figure с локальным img, alt и figcaption для каждой работы. -->
 </div>
 </section>
+<section class="section faq" id="faq" aria-labelledby="faq-title">
+<div class="faq-picture"><img src="neon-photo.jpg" width="736" height="1104" loading="lazy" alt="Радужный кот на чёрном фоне"></div>
+<div class="faq-content"><span class="kicker">Перед визитом</span><h2 id="faq-title">Что важно<br>знать</h2>
+<details><summary>Как записаться?</summary><p>Напишите мастеру в Telegram или WhatsApp — кнопки есть в разделе контактов. Укажите услугу и удобный день. Мастер ответит, уточнит стоимость и согласует время визита.</p></details>
+<details><summary>Можно ли прийти с собакой?</summary><p>Да, в студию можно с собакой. Сообщите мастеру при записи, что придёте с питомцем, чтобы заранее обсудить детали визита.</p></details>
+<details><summary>Вы выезжаете на дом?</summary><p>Да, возможен выезд на дом. Уточните у мастера, доступна ли нужная услуга с выездом, и согласуйте адрес, время и стоимость.</p></details>
+<details><summary>Есть ли подарочный сертификат?</summary><p>Да, в студии есть подарочные сертификаты. Для оформления напишите мастеру и уточните номинал, срок действия и условия использования.</p></details>
+</div></section>
 </main>
 <section class="visit section" id="visit">
 <div class="wrap contact">
@@ -84,6 +93,7 @@
 <span>Исполнитель: Меркулова Екатерина Борисовна<br>ИНН 234606763404</span>
 <a href="privacy.html">Политика конфиденциальности</a>
 </footer>
+<script src="site.js" defer></script>
 </body>
 </html>
 
